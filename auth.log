@@ -1,0 +1,20 @@
+2026-08-17 09:02:11 - Successful login for user 'jsmith' from 10.0.0.12
+2026-08-17 09:14:45 - Successful login for user 'rkumar' from 10.0.0.18
+2026-08-17 09:20:03 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:04 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:05 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:06 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:07 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:08 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:20:09 - Failed login attempt for user 'root' from 45.142.212.10
+2026-08-17 09:31:52 - Successful login for user 'admin' from 192.168.1.10
+2026-08-17 09:45:30 - Failed login attempt for user 'admin' from 192.168.1.10
+2026-08-17 09:58:17 - Port scan detected from 185.220.101.7 targeting ports 1-1024
+2026-08-17 10:02:09 - Successful login for user 'pdas' from 10.0.0.22
+2026-08-17 10:15:44 - Failed login attempt for user 'guest' from 192.168.1.45
+2026-08-17 10:22:31 - SQL injection pattern detected in request from 91.240.118.33 - payload: "' OR 1=1--"
+2026-08-17 10:30:02 - Successful login for user 'jsmith' from 10.0.0.12
+2026-08-17 10:41:19 - Large outbound data transfer (2.3GB) from host 10.0.0.55 to external IP 194.87.139.21
+2026-08-17 10:52:08 - Successful login for user 'rkumar' from 10.0.0.18
+2026-08-17 11:03:55 - Failed login attempt for user 'administrator' from 45.142.212.10
+2026-08-17 11:04:01 - Failed login attempt for user 'administrator' from 45.142.212.10
